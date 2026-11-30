@@ -1,5 +1,4 @@
-﻿    A    
-   ABA   
-  ABCBA  
- ABCDCBA 
-ABCDEDCBA
+﻿D
+CD
+BCD
+ABCD
