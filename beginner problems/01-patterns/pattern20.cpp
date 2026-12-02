@@ -35,22 +35,22 @@ int main() {
 
       cout<<endl;
     }
-    for(int i=1+n; i<=2*n; i++){
-      for(int j=i ; j>n ; j--){
-        cout<<"*";
+    
+    for (int i = n + 1; i < 2 * n; i++) {
+      for (int j = 0; j < 2 * n - i; j++) {
+          cout << "*";
       }
-      for(int j=n ; j<i ; j++){
-        cout << " ";
+      for (int j = 0; j < 2 * (i - n); j++) {
+          cout << " ";
       }
-      for(int j=n ; j<i ; j++){
-        cout << " ";
+      for (int j = 0; j < 2 * n - i; j++) {
+           cout << "*";
       }
-      for(int j=n ; j<i ; j++){
-        cout << "*";
-      }
-
-      cout<<endl;
+      cout << endl;
     }
+    
 
     return 0;
 }
+
+/// INCOMPLETE CODE
