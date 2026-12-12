@@ -2,7 +2,7 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-int reverse(int n) {
+void reverse(int n) {
     int digit,rev=0;
 
     while(n>0){
@@ -11,7 +11,7 @@ int reverse(int n) {
       n/=10;
     }
 
-    return rev;
+    cout<<rev<<endl;
 }
 
 int main() {
@@ -20,7 +20,7 @@ int main() {
     while (t--) {
         int n;
         cin>>n;
-        cout<<reverse(n)<<endl;
+        reverse(n);
     }
     return 0;
 }
