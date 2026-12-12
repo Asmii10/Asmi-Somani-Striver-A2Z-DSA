@@ -22,4 +22,4 @@ int main() {
     return 0;
 } 
 
-//digits
+//counting numbr of digits
